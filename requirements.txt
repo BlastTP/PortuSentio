@@ -1,0 +1,52 @@
+# Flask i rozszerzenia
+flask
+flask_sqlalchemy
+flask_login
+werkzeug
+
+# Analiza języka
+spacy==3.5.0
+absl-py
+gast
+astunparse
+h5py
+
+# Uczenie maszynowe / NLP
+torch>=2.5.0,<3.0
+transformers==4.38.1
+scikit-learn<1.4
+pandas==1.5.3
+numpy==1.24.4
+google-pasta>=0.1.1
+grpcio<2.0
+psutil==5.9.8
+flatbuffers>=23.5.26 
+libclang>=13.0.0
+tensorflow-io-gcs-filesystem>=0.23.1
+protobuf>=3.20.3,<4
+markdown>=2.6.8
+tensorboard-data-server>=0.7.0,<0.8.0
+exceptiongroup
+accelerate==0.27.2
+
+# PDF raporty
+reportlab==4.3.1
+
+# Wykresy i analiza
+matplotlib==3.9.4
+openpyxl==3.1.5
+
+# BERTopic (jeśli używasz topic modelingu)
+bertopic==0.17.0
+
+# Testowanie
+pytest==8.3.5
+ml-dtypes==0.3.1
+termcolor
+opt_einsum
+
+# Wymagany przez Cloud Run
+gunicorn==21.2.0
+
+#Hosting 
+google-cloud-storage
